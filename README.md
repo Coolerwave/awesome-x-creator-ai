@@ -12,6 +12,7 @@ Built from the [Cooler X Toolkit](https://coolerwave-x-toolkit.web.app/). More t
 - [Publishing](#publishing)
 - [Analytics](#analytics)
 - [Workflow and Agents](#workflow-and-agents)
+- [Works With Any AI](#works-with-any-ai)
 - [Agent Setups](#agent-setups)
 - [More](#more)
 
@@ -114,6 +115,74 @@ Built from the [Cooler X Toolkit](https://coolerwave-x-toolkit.web.app/). More t
 - [Google Gen AI SDK](https://github.com/googleapis/python-genai): Use supported Gemini APIs from Python.
 - [OpenAI Codex](https://github.com/openai/codex): Configure local developer tools and reusable workflows with Codex.
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook): Explore implementation examples for OpenAI tools and APIs.
+
+## Works With Any AI
+
+Tools that work with Claude, ChatGPT, Gemini, Grok or local models, for research, writing, voice, video, images and automation.
+
+### Official AI CLIs and SDKs
+
+- [Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python): Call Claude from Python scripts that draft, rewrite or summarize posts.
+- [OpenAI Python Library](https://github.com/openai/openai-python): Use OpenAI models from Python for writing, transcription and image tasks.
+- [Gemini API Cookbook](https://github.com/google-gemini/cookbook): Copy working examples for text, image, audio and video tasks with the Gemini API.
+- [Vercel AI SDK](https://github.com/vercel/ai): Build TypeScript apps that switch between Claude, OpenAI, Gemini, xAI and other providers.
+- [OpenAI Agents SDK JS](https://github.com/openai/openai-agents-js): Build multi-agent and voice agent workflows in JavaScript or TypeScript.
+
+### Local Models and Chat Apps
+
+- [Ollama](https://github.com/ollama/ollama): Run open models like Qwen, Gemma and gpt-oss on your own computer with one command.
+- [Open WebUI](https://github.com/open-webui/open-webui): Chat with local Ollama models or API models in a browser interface you host yourself.
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat): Use ChatGPT, Claude, Gemini, DeepSeek and local models from one self-hosted chat app.
+- [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm): Chat with your own notes, documents and drafts using local or cloud models.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp): Run open language models locally on modest hardware, including laptops without a GPU.
+- [LobeHub](https://github.com/lobehub/lobehub): Set up a self-hosted chat workspace with many AI providers and custom assistants.
+
+### Web to Text and Research
+
+- [MarkItDown](https://github.com/microsoft/markitdown): Convert PDFs, Word files, slides and other documents into Markdown an AI can read.
+- [Jina Reader](https://github.com/jina-ai/reader): Turn a web page URL into clean text for summaries and research notes.
+- [Docling](https://github.com/docling-project/docling): Extract text, tables and structure from PDFs and office documents for AI research.
+- [Deep Research](https://github.com/dzhng/deep-research): Research a topic in several search and reading steps and return a sourced report.
+- [DeerFlow](https://github.com/bytedance/deer-flow): Run a research agent that plans, searches, reads sources and writes longer reports.
+- [SearXNG](https://github.com/searxng/searxng): Run your own metasearch engine to gather results from many search services.
+
+### Voice and Audio
+
+- [Chatterbox](https://github.com/resemble-ai/chatterbox): Generate natural voiceovers from text, with voice cloning from a short sample.
+- [F5-TTS](https://github.com/SWivid/F5-TTS): Clone a voice from a short clip and read new scripts in that voice.
+- [Fish Speech](https://github.com/fishaudio/fish-speech): Create multilingual text-to-speech audio for narration and video voiceovers.
+- [CosyVoice](https://github.com/QwenAudio/CosyVoice): Generate multilingual speech with control over voice, emotion and style.
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper): Transcribe audio and video faster than the original Whisper with the same accuracy.
+- [YouTube Transcript API](https://github.com/jdepoix/youtube-transcript-api): Get subtitles and transcripts from YouTube videos to turn into posts or scripts.
+
+### Video
+
+- [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo): Generate HD short videos from a topic or keyword with script, footage and voiceover.
+- [AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator): Cut long videos into vertical shorts by finding highlights and adding captions.
+- [LosslessCut](https://github.com/mifi/lossless-cut): Trim and cut video and audio clips quickly without re-encoding.
+- [OpenCut](https://github.com/OpenCut-app/OpenCut): Edit videos in an open-source editor similar to CapCut.
+- [Wan2.2](https://github.com/Wan-Video/Wan2.2): Generate video clips from text prompts or images with open video models.
+
+### Images
+
+- [InvokeAI](https://github.com/invoke-ai/InvokeAI): Generate and edit images with open models in a visual canvas interface.
+- [Qwen-Image](https://github.com/QwenLM/Qwen-Image): Generate images with readable text inside them and edit existing images.
+- [rembg](https://github.com/danielgatis/rembg): Remove the background from photos for thumbnails, cutouts and banners.
+- [Excalidraw](https://github.com/excalidraw/excalidraw): Draw hand-drawn style diagrams and explainers to share as images.
+- [Diffusers](https://github.com/huggingface/diffusers): Run open image and video generation models from Python.
+
+### Automation
+
+- [Activepieces](https://github.com/activepieces/activepieces): Build no-code automations that connect AI models with apps and content workflows.
+- [Dify](https://github.com/langgenius/dify): Build AI apps and workflows with prompts, knowledge bases and tools in one workspace.
+- [CrewAI](https://github.com/crewAIInc/crewAI): Set up teams of AI agents with roles, such as researcher, writer and editor.
+- [Browser Use](https://github.com/browser-use/browser-use): Let an AI agent open websites, read pages and collect information from the browser.
+
+### Prompt Libraries
+
+- [Prompts.chat](https://github.com/f/prompts.chat): Browse a large community collection of prompts, formerly Awesome ChatGPT Prompts.
+- [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): Learn prompting techniques with guides, examples and notebooks.
+- [Anthropic Prompt Engineering Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial): Practice writing better prompts through interactive lessons.
 
 ## Agent Setups
 
