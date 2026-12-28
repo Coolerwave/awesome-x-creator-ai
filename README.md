@@ -72,6 +72,7 @@ Built from the [Cooler X Toolkit](https://coolerwave-x-toolkit.web.app/). More t
 - [Postiz](https://github.com/gitroomhq/postiz-app): Prepare a publishing calendar and queue approved posts.
 - [Pendpost](https://github.com/pendpost/pendpost): Review drafts before publishing.
 - [TryPost](https://github.com/trypostit/trypost): Explore scheduling integrations and APIs.
+- [Sofia](https://github.com/badjilounes/sofia-mcp): Draft and schedule X posts via MCP with a free allowance of four posts per network each month.
 
 ## Analytics
 
